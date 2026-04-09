@@ -17,14 +17,12 @@ public class KalkulatorMimpi {
         double hari = harga/gaji;
         
 //array waktu
-        double waktu[]= {7,1,(1/24),(1/1440),(1/86400)};
+        double waktu[]= {7,1,(24),(1440),(86400)};
         String satuan[]= {"Minggu","Hari","Jam","Menit","Detik"} ; 
         int f = 0;
-        while (hari/waktu[f]>=1){
+        while (hari*waktu[f]>=1){
             System.out.println("Anda harus bekerja selama " + (hari/waktu[f]) + " " + satuan [f] +" agar bisa membeli " + barang);
-            if (f<waktu.length){
-                f++;
-            }
+            f++;
         }
     }
 }
