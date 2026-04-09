@@ -14,15 +14,8 @@ public class KalkulatorMimpi {
 //nilai gaji atau penghasilan
         System.out.print("Berapa penghasilan Harian Anda ?\t\t: ");
         double gaji = fira.nextDouble();
-        double hari = harga/gaji;
-        
-//array waktu
-        double waktu[]= {7,1,(24),(1440),(86400)};
-        String satuan[]= {"Minggu","Hari","Jam","Menit","Detik"} ; 
+        double hari = harga/gaji; 
         int f = 0;
-        while (hari*waktu[f]>=1){
-            System.out.println("Anda harus bekerja selama " + (hari/waktu[f]) + " " + satuan [f] +" agar bisa membeli " + barang);
-            f++;
-        }
+        System.out.println("Anda harus bekerja selama " + (hari) + " hari agar bisa membeli " + barang);
     }
 }
